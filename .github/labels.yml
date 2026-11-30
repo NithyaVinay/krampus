@@ -1,0 +1,18 @@
+- {name: soc-s1, color: 3B82F6, description: "FOSSSoC Season 1 official challenge"}
+- {name: level:easy, color: 10B981, description: "10 points — Beginner friendly"}
+- {name: level:medium, color: F59E0B, description: "25 points — Intermediate challenge"}
+- {name: level:hard, color: EF4444, description: "50 points — Advanced challenge"}
+- {name: quality:excellent, color: 8B5CF6, description: "+5 bonus points for outstanding code & PR quality"}
+- {name: up-for-grabs, color: ededed, description: "Available for any eligible contributor to /claim"}
+- {name: Changes Requested, color: 1d76db, description: "Some changes are needed before merge"}
+- {name: Merge Conflict, color: fbca04, description: "PR has merge conflicts"}
+- {name: invalid, color: e4e669, description: "Not valid or closed early"}
+- {name: spam, color: 000000, description: "Spam PR or issue"}
+- {name: good first issue, color: 7057ff}
+- {name: bug, color: d73a4a}
+- {name: enhancement, color: a2eeef}
+- {name: gameplay, color: fbca04}
+- {name: UI, color: 0e8a16}
+- {name: art, color: f9d0c4}
+- {name: audio, color: c5def5}
+- {name: documentation, color: 0075ca}
