@@ -26,10 +26,10 @@ const Menu = {
   close() {
     if (!this.open_) return;
 
-    // Release keyboard focus to prevent accidental fullscreen toggling.
+    // Release keyboard focus if an element inside the menu is currently focused.
     const active = document.activeElement;
-    if (active instanceof HTMLElement) {
-        active.blur();
+    if (active instanceof HTMLElement && this.el.contains(active)) {
+      active.blur();
     }
 
     Settings.capturing = null;
@@ -46,7 +46,7 @@ const Menu = {
     const w = this.waiters;
     this.waiters = [];
     w.forEach(r => r());
-},
+  },
   shop(stock) { this.open('shop', { stock, shopTab: 'buy', msg: 'Ivo: "Take your time. The cold keeps."' }); return this.wait(); },
 
   // ------------------------------------------------------------------ rendering
